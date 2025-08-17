@@ -1,0 +1,1 @@
+export default function App(){ return <div style={{padding:20}}>Suite Loc app – code frontend à coller ici (version build-fix). Si tu utilises le zip complet précédent, remplace ce composant par celui fourni.</div> }
